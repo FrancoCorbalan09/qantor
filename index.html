@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>QANTOR 1</title>
+</head>
+<body>
+ <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo-icon">Q</div>
+                <span>QANTOR</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Home</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="#contacto" class="btn-outline">Comenzar proyecto</a>
+                <a href="#contacto" class="btn-solid">Cotizar</a>
+            </div>
+            <button class="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>
+                Software & Technology
+                <span class="highlight">transforma tu negocio</span>
+            </h1>
+            <p>
+                Desarrollamos soluciones digitales a medida que combinan diseño y tecnología para impulsar tu empresa al siguiente nivel.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn-solid">Cotizar proyecto</a>
+                <a href="#servicios" class="btn-outline">Ver servicios</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="phone-mockup">
+                <div class="phone-screen">
+                    <div class="screen-content">
+                        <div class="code-line">
+                            <span>&lt;</span>
+                            <span>Web Development</span>
+                        </div>
+                        <div class="code-line">
+                            <span>&lt;</span>
+                            <span>Mobile Apps</span>
+                        </div>
+                        <div class="code-line">
+                            <span>&lt;</span>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="code-line">
+                            <span>&lt;</span>
+                            <span>Cloud Solutions</span>
+                        </div>
+                        <div class="code-line">
+                            <span>&lt;</span>
+                            <span>Custom Software</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-subtitle">Soluciones tecnológicas completas para tu negocio</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Desarrollo Web</h3>
+                <p>Creamos sitios web modernos, responsivos y optimizados para convertir visitantes en clientes.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Apps Móviles</h3>
+                <p>Desarrollamos aplicaciones móviles nativas y multiplataforma con experiencias excepcionales.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Diseño UI/UX</h3>
+                <p>Diseñamos interfaces intuitivas y atractivas que mejoran la experiencia del usuario.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Software a Medida</h3>
+                <p>Desarrollamos soluciones personalizadas que se adaptan perfectamente a tu negocio.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">☁️</div>
+                <h3>Cloud Solutions</h3>
+                <p>Implementamos infraestructura en la nube escalable, segura y de alto rendimiento.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚀</div>
+                <h3>Consultoría Tech</h3>
+                <p>Te asesoramos en la transformación digital de tu empresa con las mejores tecnologías.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision" id="nosotros">
+        <h2 class="section-title">Nuestra Identidad</h2>
+        <p class="section-subtitle">Los valores que nos definen</p>
+        <div class="mv-container">
+            <div class="mv-card">
+                <h3><span class="mv-icon">🎯</span> Misión</h3>
+                <p>
+                    Desarrollar soluciones digitales a medida que combinen diseño y tecnología para ayudar a empresas y emprendedores a crecer, optimizar sus procesos y ofrecer experiencias modernas, eficientes y profesionales.
+                </p>
+                <span class="highlight-text">Creamos soluciones digitales que impulsan negocios.</span>
+            </div>
+            <div class="mv-card">
+                <h3><span class="mv-icon">🌟</span> Visión</h3>
+                <p>
+                    Ser una empresa referente en desarrollo de software y diseño digital en la Región, reconocida por la calidad de sus productos, la cercanía con sus clientes y la capacidad de transformar ideas en soluciones tecnológicas reales y escalables.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="contact-content">
+            <h2>¿Listo para empezar?</h2>
+            <p class="contact-subtitle">Conversemos sobre tu próximo proyecto</p>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Teléfono">
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Empresa">
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar mensaje</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 Qantor Software & Technology. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
